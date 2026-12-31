@@ -14,7 +14,7 @@ Roll back: check out the previous `deployed-*` tag, rebuild the installer, redep
 Never commit: `.env`, tokens, the Lofty key, anything under `pi/agent-*`, `dist/` (generated).
 
 ## The public repo
-`origin` is `William-Brush/declankify-lxc` on GitHub, and it is **public**. It holds clean snapshots of `main` only: never the
+`origin` is `William-Brush/DeClankify` on GitHub, and it is **public**. It holds clean snapshots of `main` only: never the
 branches, the `deployed-*` tags or the working history, whose files and commit messages name the client and the infrastructure.
 The full history lives only in this local repo (a bundle backup is in the project notes).
 

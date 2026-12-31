@@ -4,6 +4,10 @@
 
 This repo is the whole server side: the upload endpoint, the memo runner, the review page, the CRM guard, and the installer for the Proxmox LXC it all runs on. It has run for one pilot client since 2026-11-28. Built for Lyceum Demo Day 2026.
 
+[![Watch the DeClankify pitch on YouTube: a real estate agent who needs his CRM, and hates screens](docs/img/declankify-pitch.jpg)](https://www.youtube.com/watch?v=n3FwDTtTrCE)
+
+**[Watch the pitch on YouTube](https://www.youtube.com/watch?v=n3FwDTtTrCE)** (5 minutes, with a demo on the phone)
+
 ## Demo Day in short
 | | |
 |---|---|
@@ -77,6 +81,7 @@ The model runs inside **Pi**, an open-source coding-agent CLI (npm `@earendil-wo
 | `env.example` | the `.env` template (no secrets) |
 | `docs/SERVICE-OVERVIEW-CLIENT.md` | the plain-language overview for a client: what happens to their recordings |
 | `docs/img/declankify-flow.png` | the flow diagram above (from the Demo Day presentation); left out of the installer |
+| `docs/img/declankify-pitch.jpg` | the cover picture for the pitch video at the top (a frame of the video); left out of the installer |
 | `BRANCHING.md` | `main` is what is deployed (tagged `deployed-*`), `dev` is tested and waiting, `feature/*` is work; how the public repo is published |
 | `AGENTS.md` | the map for an AI agent working in this repo: what may move, what may not, the install order, the tests |
 
