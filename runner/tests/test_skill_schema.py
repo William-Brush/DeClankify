@@ -1,6 +1,6 @@
 """The skill and the guard against Lofty's own tool schemas (apply speed-up: "no guesswork on how to structure the JSON").
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s runner/tests -p "test_skill_schema.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s runner/tests -p "test_skill_schema.py" -v
 
 The fixture runner/tests/fixtures/lofty-tools.json is the live `tools/list` of the Lofty MCP server (read 2026-11-29; refresh with
 runner/refresh_lofty_schema.sh and read the diff). What is checked offline is only what the schema DECLARES. What it leaves free-form is listed

@@ -1,4 +1,4 @@
-"""python3 -m unittest discover -s runner/tests -v   (from the declankify-lxc folder; standard library only)"""
+"""python3 -m unittest discover -s runner/tests -v   (from the DeClankify folder; standard library only)"""
 import json, sys, unittest
 from datetime import datetime
 from pathlib import Path

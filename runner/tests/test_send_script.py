@@ -1,7 +1,7 @@
 """D17: the Send without a model, on the runner's side. The writer is a stand-in that checks the plan's sha256 like lofty-apply.mjs and answers
 with the one JSON line the real script prints. Made-up data only (the test lead).
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s runner/tests -p "test_send_script.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s runner/tests -p "test_send_script.py" -v
 """
 import hashlib
 import json

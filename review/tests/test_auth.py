@@ -1,6 +1,6 @@
 """Login for the review page: passwords, sessions, CSRF, lockout, and the page behind it. Offline, made-up data, standard library only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s review/tests -p "test_auth.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s review/tests -p "test_auth.py" -v
 """
 import contextlib
 import http.client

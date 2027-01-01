@@ -1,6 +1,6 @@
 """The client's Send, on the runner's side: requests in the outbox become reviewed payloads, applied once per memo. Made-up data only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s runner/tests -p "test_push.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s runner/tests -p "test_push.py" -v
 
 No Pi, no model, no Lofty: the agent is a function that returns the JSON events Pi would have printed.
 """

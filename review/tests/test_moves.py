@@ -1,7 +1,7 @@
 """D17, Will 2026-11-30: send an item as another kind (a reminder or a property into the note, a note as a reminder), the card's exact-words
 panel, and the review image importing the composer. Made-up data only (the test lead).
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s review/tests -p "test_moves.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s review/tests -p "test_moves.py" -v
 """
 import json
 import re

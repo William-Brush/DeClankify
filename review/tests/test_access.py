@@ -1,6 +1,6 @@
 """Sign-in through Cloudflare Access (access.py) and the page behind it. Offline, made-up keys and addresses, standard library only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s review/tests -p "test_access.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s review/tests -p "test_access.py" -v
 
 Every token here is signed by a throwaway key made for the tests (access_testkey.py), under a made-up team and AUD tag.
 """

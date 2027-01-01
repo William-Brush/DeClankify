@@ -1,6 +1,6 @@
 """End-to-end test of the memo runner with a REAL Pi, a mock model and a mock Lofty. No GPU box, no keys.
 
-  PI_BIN=/path/to/pi python3 -I -m unittest discover -s runner/tests -p "test_runner_e2e.py" -v   (from declankify-lxc/)
+  PI_BIN=/path/to/pi python3 -I -m unittest discover -s runner/tests -p "test_runner_e2e.py" -v   (from DeClankify/)
 
 Proves: the runner's prompts and flags reach the model as intended (tools, thinking level, skill text), the JSON
 is checked and offsets fixed, the guard blocks other leads, hold mode sends nothing until approved, a retry

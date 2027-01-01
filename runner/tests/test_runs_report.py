@@ -1,6 +1,6 @@
 """The admin report (runs, memo, errors, usage). Made-up data only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s runner/tests -p "test_runs_report.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s runner/tests -p "test_runs_report.py" -v
 """
 import io
 import json

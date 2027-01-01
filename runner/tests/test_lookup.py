@@ -1,6 +1,6 @@
 """The runner's Lofty name check (decision D13): what it writes, what it never touches, how it fails. Made-up data only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s runner/tests -p "test_lookup.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s runner/tests -p "test_lookup.py" -v
 
 No Pi, no Lofty, no Docker: the lookup is a function that returns what lead-lookup.mjs would have printed.
 """

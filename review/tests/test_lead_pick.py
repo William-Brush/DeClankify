@@ -1,6 +1,6 @@
 """Choosing the right lead by address when a name matches several (decision D14). Offline, invented data. Standard library only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s review/tests -p "test_lead_pick.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s review/tests -p "test_lead_pick.py" -v
 
 The runner's name check leaves candidates (id, name, nullable address) in lead-check.json. The card lists them, the client picks one, the pick is
 a mark that carries the id (the page never renders an id), and it counts only while it is about that very check.

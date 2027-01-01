@@ -1,6 +1,6 @@
 """Token and timing tracking (apply speed-up, A0). Made-up data only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s runner/tests -p "test_usage.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s runner/tests -p "test_usage.py" -v
 
 What must hold: the figures are read from the event log, a missing field is null (never guessed), no client word ever reaches a usage file,
 a run that times out keeps its partial output, a failure in the bookkeeping never touches a memo, and the model can be chosen per phase.

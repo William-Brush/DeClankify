@@ -1,6 +1,6 @@
 """Review core tests: offline, invented data, standard library only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -m unittest discover -s review/tests -p "test_review.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -m unittest discover -s review/tests -p "test_review.py" -v
 """
 import json
 import re

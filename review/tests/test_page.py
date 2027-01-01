@@ -1,7 +1,7 @@
 """The redesigned page (static/app.css + static/app.js): headers, static files, the markup contract app.js relies on.
 Offline, made-up data (the Test Testerson sample from ui_sample.py), standard library only. Real HTTP on an ephemeral port.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s review/tests -p "test_page.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s review/tests -p "test_page.py" -v
 
 What a browser does with the markup (swipe, the sheet, the swaps) is checked with Playwright: see README "The page".
 """

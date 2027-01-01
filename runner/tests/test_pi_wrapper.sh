@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Tests pi-wrapper.sh with stand-in agent.sh / agent-batch.sh that only print what they were given.
-#   bash runner/tests/test_pi_wrapper.sh        (from declankify-lxc/; needs bash and `script` for the terminal case)
+#   bash runner/tests/test_pi_wrapper.sh        (from DeClankify/; needs bash and `script` for the terminal case)
 set -u
 HERE="$(cd "$(dirname "$0")/../.." && pwd)"
 T="$(mktemp -d)"; trap 'rm -rf "$T"' EXIT

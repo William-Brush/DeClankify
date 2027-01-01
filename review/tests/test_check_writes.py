@@ -1,6 +1,6 @@
 """The read-only check of what reached Lofty. Made-up data only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s review/tests -p "test_check_writes.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s review/tests -p "test_check_writes.py" -v
 """
 import contextlib
 import io

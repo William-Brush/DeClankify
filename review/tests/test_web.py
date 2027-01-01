@@ -1,6 +1,6 @@
 """Review page tests: offline, invented data, standard library only. Real HTTP on an ephemeral loopback port.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s review/tests -p "test_web.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s review/tests -p "test_web.py" -v
 
 The page is the queue (held memos: look, fix, remove, then Send) above a read-only history ("Sent to Lofty") with a date filter.
 """

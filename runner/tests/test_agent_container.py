@@ -1,6 +1,6 @@
 """A run that exceeds its time limit must stop its container, not just the docker client (found by the 2026-11-29 fact-check).
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s runner/tests -p "test_agent_container.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s runner/tests -p "test_agent_container.py" -v
 
 No Pi, no Docker, no Lofty: subprocess.run is faked, and agent-batch.sh runs against a stand-in `docker` that only records its arguments.
 """

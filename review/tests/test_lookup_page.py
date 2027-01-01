@@ -1,6 +1,6 @@
 """The review page's use of the runner's Lofty name check (decision D13). Offline, invented data. Standard library only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s review/tests -p "test_lookup_page.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s review/tests -p "test_lookup_page.py" -v
 
 The check is a hint on the card; it is shown only while it is about the name the memo will be sent under, nothing Lofty returned
 is rendered, and a memo with no check looks exactly as before.

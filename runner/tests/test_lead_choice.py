@@ -1,7 +1,7 @@
 """The runner's side of choosing a lead (decision D14): candidates in the check, the lookup at Send for the final name, a client's pick handed to
 the guard, and what is kept afterwards. Made-up data only.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s runner/tests -p "test_lead_choice.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s runner/tests -p "test_lead_choice.py" -v
 
 No Pi, no model, no Lofty, no Docker: the agent and the lookup are functions.
 """

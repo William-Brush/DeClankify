@@ -3,7 +3,7 @@
 the Run bar, failure paths, XSS and headers, accessibility. Independent QA of the redesign: these tests assert what the
 design spec (and plain sense) says SHOULD happen, so a failing test here is a bug report, not a broken test.
 
-  cd /root/mindvault/30_Workflows/declankify-lxc && python3 -I -B -m unittest discover -s review/tests -p "test_ui_browser.py" -v
+  cd /root/mindvault/30_Workflows/DeClankify && python3 -I -B -m unittest discover -s review/tests -p "test_ui_browser.py" -v
 
 Skips the whole module when Playwright or its Chromium is missing (the production LXC has neither). Every test boots the REAL handler
 (web.make_server) on a free loopback port over fresh sample data in a temp dir (ui_sample.build_ui_sample: Test Testerson only),
